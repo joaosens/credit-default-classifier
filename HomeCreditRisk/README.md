@@ -12,7 +12,7 @@ The focus of this project was not only model training, but also feature engineer
 
 ## Data
 
-![data](HomeCreditRisk/assets/data.PNG)
+![data](assets/data.PNG)
 
 Main dataset:
 
@@ -65,18 +65,18 @@ All external datasets were grouped by SK_ID_CURR and merged into the main datase
 
 Logistic Regression was used as a linear baseline.
 
-![ROCCurveLogistic](HomeCreditRisk/assets/ROCCurveLogistic.png)
+![ROCCurveLogistic](assets/ROCCurveLogistic.png)
 
 ### Final Model
 
 HistGradientBoostingClassifier was selected due to improved ranking performance (ROC-AUC).
 
-![ROCCurveHGB](HomeCreditRisk/assets/ROCCurveHGB.png)
-![ROCModels](HomeCreditRisk/assets/ROCModels.PNG)
+![ROCCurveHGB](assets/ROCCurveHGB.png)
+![ROCModels](assets/ROCModels.PNG)
 
 The performance improvement over the linear baseline was modest (~1%), but consistent across validation folds. Even small improvements in ranking performance can lead to significant financial impact at scale.
 
-![FeaturesImportance](HomeCreditRisk/assets/FeaturesImportance.png)
+![FeaturesImportance](assets/FeaturesImportance.png)
 
 ---
 
